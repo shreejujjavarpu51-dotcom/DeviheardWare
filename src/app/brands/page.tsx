@@ -16,7 +16,14 @@ export const metadata: Metadata = pageMetadata({
   description:
     "Brands supplied by Devi Hardware in Hyderabad: Vahini, Supreme, Astral and Sudhakar pipes, Havells, Polycab and Birla Orient electricals, and Birla Opus paints and putty.",
   path: "/brands",
-  keywords: ["Vahini pipes", "Supreme pipes", "Astral pipes", "Sudhakar pipes", "Havells", "Polycab", "Birla Orient", "Birla Opus paints and putty"],
+  keywords: [
+    "Vahini pipes dealer Hyderabad", "Supreme pipes dealer Hyderabad",
+    "Astral pipes dealer Hyderabad", "Sudhakar pipes dealer Hyderabad",
+    "Havells authorized dealer Hyderabad", "Polycab authorized dealer Hyderabad",
+    "Birla Orient authorized dealer Hyderabad", "Birla Opus paint dealer Hyderabad",
+    "authorised pipe dealer Hyderabad", "authorised electrical dealer Hyderabad",
+    "branded hardware Hyderabad", "genuine construction materials Hyderabad",
+  ],
 });
 
 export default function BrandsPage() {

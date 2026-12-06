@@ -15,7 +15,15 @@ export const metadata: Metadata = pageMetadata({
   description:
     "Devi Hardware is a Hyderabad-based B2B supplier of construction and interior materials, sourcing pipes, electricals, paints and putty through authorised dealer networks and trusted brands.",
   path: "/about",
-  keywords: ["About Devi Hardware", "B2B construction supplier Hyderabad"],
+  keywords: [
+    "About Devi Hardware",
+    "Devi Hardware Hyderabad company",
+    "B2B construction supplier Hyderabad",
+    "trusted hardware supplier Hyderabad",
+    "reliable building material dealer Hyderabad",
+    "hardware company Hyderabad",
+    "construction supply company Hyderabad",
+  ],
 });
 
 const values = [

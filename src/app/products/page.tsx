@@ -16,7 +16,15 @@ export const metadata: Metadata = pageMetadata({
   description:
     "Pipes, Havells, Polycab and Birla Orient electricals, Birla Opus paints and wall putty, and construction hardware — supplied to builders, interior firms and contractors in Hyderabad.",
   path: "/products",
-  keywords: ["Vahini pipes Hyderabad", "Supreme pipes Hyderabad", "Astral pipes Hyderabad", "Havells supplier Hyderabad", "Polycab wires Hyderabad", "Birla Orient electricals", "Birla Opus paints Hyderabad", "wall putty supplier"],
+  keywords: [
+    "Vahini pipes Hyderabad", "Supreme pipes Hyderabad", "Astral pipes Hyderabad", "Sudhakar pipes Hyderabad",
+    "PVC pipe dealer Hyderabad", "CPVC pipe supplier Hyderabad", "SWR pipes Hyderabad",
+    "Havells wires Hyderabad", "Polycab wires Hyderabad", "Birla Orient switches Hyderabad",
+    "electrical cables supplier Hyderabad", "MCB distributor Hyderabad",
+    "Birla Opus paint dealer Hyderabad", "wall putty supplier Hyderabad", "interior paint Hyderabad",
+    "construction hardware Hyderabad", "plumbing material Hyderabad",
+    "buy pipes online Hyderabad", "building materials wholesale Hyderabad",
+  ],
 });
 
 export default function ProductsPage() {

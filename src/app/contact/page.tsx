@@ -13,7 +13,16 @@ export const metadata: Metadata = pageMetadata({
   title: "Contact Us",
   description: `Contact Devi Hardware, Hyderabad, for pipes, electrical supplies, paints, putty and construction materials. Call or WhatsApp ${siteConfig.phone.display}.`,
   path: "/contact",
-  keywords: ["contact hardware supplier Hyderabad", "construction material enquiry Hyderabad"],
+  keywords: [
+    "contact hardware supplier Hyderabad",
+    "construction material enquiry Hyderabad",
+    "hardware supplier phone number Hyderabad",
+    "building material supplier WhatsApp Hyderabad",
+    "get hardware quote Hyderabad",
+    "pipe supplier contact Hyderabad",
+    "electrical material enquiry Hyderabad",
+    "paint supplier contact Hyderabad",
+  ],
 });
 
 const steps = [

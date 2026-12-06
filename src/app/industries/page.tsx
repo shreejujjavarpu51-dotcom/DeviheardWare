@@ -17,7 +17,18 @@ export const metadata: Metadata = pageMetadata({
   description:
     "Construction material supply for builders and developers, interior firms, enamel paint manufacturing units, contractors and electrical contractors in Hyderabad.",
   path: "/industries",
-  keywords: ["building material supplier for builders Hyderabad", "interior materials supplier Hyderabad", "electrical contractor supplies Hyderabad"],
+  keywords: [
+    "building material supplier for builders Hyderabad",
+    "construction material for real estate developers Hyderabad",
+    "interior material supplier Hyderabad",
+    "hardware for interior designers Hyderabad",
+    "electrical contractor supplies Hyderabad",
+    "material supplier for contractors Hyderabad",
+    "enamel paint raw material Hyderabad",
+    "paint manufacturing unit supplies Hyderabad",
+    "B2B hardware for construction companies Hyderabad",
+    "bulk material supply Hyderabad",
+  ],
 });
 
 export default function IndustriesPage() {

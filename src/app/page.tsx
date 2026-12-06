@@ -16,6 +16,20 @@ export const metadata: Metadata = {
     description:
       "B2B supplier of pipes, electrical supplies, paints, putty and construction materials in Hyderabad. Trusted brands — Vahini, Supreme, Astral, Sudhakar, Havells, Polycab, Birla Orient and Birla Opus — for builders, interior firms and contractors.",
     path: "/",
+    keywords: [
+      "hardware supplier near me Hyderabad",
+      "construction material shop Hyderabad",
+      "building material dealer Hyderabad",
+      "Vahini pipes dealer Hyderabad",
+      "Supreme pipes dealer Hyderabad",
+      "Astral pipes dealer Hyderabad",
+      "Havells dealer Hyderabad",
+      "Polycab dealer Hyderabad",
+      "Birla Orient dealer Hyderabad",
+      "wholesale hardware Hyderabad",
+      "B2B construction supply Hyderabad",
+      "pipes electrical paint supplier Hyderabad",
+    ],
   }),
   // The home page uses the full default title from the root layout
   title: { absolute: "Devi Hardware | Hardware & Construction Material Suppliers in Hyderabad" },

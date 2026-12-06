@@ -10,13 +10,44 @@ type PageMetaInput = {
 };
 
 export const baseKeywords = [
-  "Hardware Suppliers in Hyderabad",
-  "Construction Material Suppliers in Hyderabad",
-  "Pipes Suppliers in Hyderabad",
-  "Electrical Material Suppliers in Hyderabad",
-  "Paint and Putty Suppliers in Hyderabad",
-  "B2B Hardware Suppliers Hyderabad",
-  "Building Material Suppliers Hyderabad",
+  // Brand name & location
+  "Devi Hardware",
+  "Devi Hardware Hyderabad",
+  "hardware shop Hyderabad",
+  "hardware store Hyderabad",
+
+  // Core category — pipes
+  "pipes supplier Hyderabad",
+  "PVC pipes Hyderabad",
+  "CPVC pipes Hyderabad",
+  "plumbing pipes Hyderabad",
+
+  // Core category — electricals
+  "electrical material supplier Hyderabad",
+  "wires and cables supplier Hyderabad",
+  "MCB supplier Hyderabad",
+  "switches and sockets Hyderabad",
+
+  // Core category — paints & putty
+  "paint supplier Hyderabad",
+  "wall putty supplier Hyderabad",
+  "Birla Opus paint dealer Hyderabad",
+
+  // B2B & buyer intent
+  "B2B hardware supplier Hyderabad",
+  "building material supplier Hyderabad",
+  "construction material supplier Hyderabad",
+  "bulk hardware supplier Hyderabad",
+  "wholesale building materials Hyderabad",
+
+  // Customer types
+  "hardware supplier for builders Hyderabad",
+  "hardware supplier for contractors Hyderabad",
+  "hardware supplier for interior designers Hyderabad",
+
+  // Location variations
+  "hardware supplier Telangana",
+  "construction materials Hyderabad",
 ];
 
 /** Builds consistent per-page metadata: title, description, canonical, Open Graph, Twitter. */

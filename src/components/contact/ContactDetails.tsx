@@ -52,7 +52,10 @@ export function ContactDetails() {
           </span>
           <span>
             <span className="block text-xs font-semibold tracking-[0.14em] text-slate-text uppercase">Email</span>
-            <span className="mt-1 block font-display text-lg font-bold break-all text-navy">{siteConfig.email}</span>
+            <span className="mt-1 block font-display text-lg font-bold break-words text-navy">
+              {siteConfig.email.split("@")[0]}
+              <wbr />@{siteConfig.email.split("@")[1]}
+            </span>
           </span>
         </a>
       )}

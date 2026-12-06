@@ -19,11 +19,11 @@ export const siteConfig = {
     e164: "+919483541617",
   },
   /** Digits only, country code first — used for wa.me links. */
-  whatsappNumber: "917989821617",
+  whatsappNumber: "919483541617",
   /** Inbox that receives website enquiries (form "Send by Email" button + automatic emails). */
-  enquiryEmail: process.env.NEXT_PUBLIC_ENQUIRY_EMAIL || "rajayerra2610@gmail.com",
-  /** Public email, only when confirmed (set NEXT_PUBLIC_CONTACT_EMAIL). */
-  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "",
+  enquiryEmail: process.env.NEXT_PUBLIC_ENQUIRY_EMAIL || "shreejujjavarpu51@gmail.com",
+  /** Public email for customer questions (override with NEXT_PUBLIC_CONTACT_EMAIL). */
+  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "shreejujjavarpu51@gmail.com",
   location: {
     city: "Hyderabad",
     region: "Telangana",

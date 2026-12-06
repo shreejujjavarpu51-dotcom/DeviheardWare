@@ -116,7 +116,7 @@ No prices, stock levels or technical specifications are displayed anywhere — t
 
 ## WhatsApp integration
 
-- Number: **+91 79898 21617** → `https://wa.me/917989821617?text=…`
+- Number: **+91 94835 41617** → `https://wa.me/919483541617?text=…`
 - Messages are built in `src/lib/whatsapp.ts` and encoded with `encodeURIComponent`.
 - Links open in a new tab: the WhatsApp app on phones, WhatsApp Web/Desktop on computers.
 - The message is only **pre-filled** — the customer reviews it and presses Send. Nothing is sent automatically.
@@ -142,7 +142,7 @@ Validation (`src/lib/validation.ts`, same rules in browser and server): name, In
 
 ### 1. Email setup (≈5 minutes)
 
-Enquiries go to **rajayerra2610@gmail.com** by default (`ENQUIRY_TO_EMAIL`). The form also always offers a **Send by Email** button that opens the visitor's email app pre-filled to this address, which works even before SMTP is set up.
+Enquiries go to **shreejujjavarpu51@gmail.com** by default (`ENQUIRY_TO_EMAIL`). The form also always offers a **Send by Email** button that opens the visitor's email app pre-filled to this address, which works even before SMTP is set up.
 
 **Gmail or Google Workspace**
 1. Turn on **2-Step Verification** for the Google account.
@@ -151,9 +151,9 @@ Enquiries go to **rajayerra2610@gmail.com** by default (`ENQUIRY_TO_EMAIL`). The
    ```
    SMTP_HOST=smtp.gmail.com
    SMTP_PORT=587
-   SMTP_USER=rajayerra2610@gmail.com
+   SMTP_USER=shreejujjavarpu51@gmail.com
    SMTP_PASSWORD=abcd efgh ijkl mnop     # the App password (not your normal Gmail password)
-   ENQUIRY_TO_EMAIL=rajayerra2610@gmail.com   # comma-separate to notify several people
+   ENQUIRY_TO_EMAIL=shreejujjavarpu51@gmail.com   # comma-separate to notify several people
    ENQUIRY_SEND_ACKNOWLEDGEMENT=true
    ```
 Other providers: Zoho `smtp.zoho.in`, Microsoft 365 `smtp.office365.com`, or the SMTP details from your hosting control panel.
@@ -164,7 +164,7 @@ A website cannot send WhatsApp messages through the normal WhatsApp app. The off
 
 1. **Meta Business account** — create one at business.facebook.com (free).
 2. **Developer app** — at developers.facebook.com → *My Apps* → *Create app* → type **Business** → add the **WhatsApp** product and link your business account.
-3. **Sender number** — in WhatsApp Manager → *Phone numbers*, add a number that will **send** the notifications. ⚠️ A number registered on the Cloud API can't be used in the normal WhatsApp app at the same time, so use a **second number** (not +91 79898 21617, which keeps receiving messages as usual). Meta's free test number also works for trials (you must add your own number as a test recipient).
+3. **Sender number** — in WhatsApp Manager → *Phone numbers*, add a number that will **send** the notifications. ⚠️ A number registered on the Cloud API can't be used in the normal WhatsApp app at the same time, so use a **second number** (not +91 94835 41617, which keeps receiving messages as usual). Meta's free test number also works for trials (you must add your own number as a test recipient).
 4. **Message template** — WhatsApp Manager → *Message templates* → *Create template*:
    - Category: **Utility** · Name: `website_enquiry` · Language: **English** (`en`)
    - Body (copy exactly, keep the six placeholders in order):
@@ -185,9 +185,9 @@ A website cannot send WhatsApp messages through the normal WhatsApp app. The off
    WHATSAPP_PHONE_NUMBER_ID=1234567890      # ID of the SENDER number (API Setup page)
    WHATSAPP_TEMPLATE_NAME=website_enquiry
    WHATSAPP_TEMPLATE_LANGUAGE=en
-   WHATSAPP_NOTIFY_TO=917989821617          # who receives the alert; comma-separate several
+   WHATSAPP_NOTIFY_TO=919483541617          # who receives the alert; comma-separate several
    ```
-7. Redeploy, submit a test enquiry, and check WhatsApp on +91 79898 21617.
+7. Redeploy, submit a test enquiry, and check WhatsApp on +91 94835 41617.
 
 Costs: Meta charges per business-initiated template message (utility rates in India are low — see Meta's current WhatsApp pricing). Email via Gmail/Zoho is free.
 

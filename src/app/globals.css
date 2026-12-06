@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+/* ───────────── Design tokens ───────────── */
+@theme {
+  --color-navy-950: #061a2e;
+  --color-navy-900: #08223c;
+  --color-navy: #0b2d4f;
+  --color-navy-700: #123d64;
+  --color-navy-500: #2a5b88;
+  --color-navy-100: #e4ecf5;
+  --color-navy-50: #f0f5fa;
+
+  --color-brand-red: #ed1c24;
+  --color-brand-red-dark: #c9141b;
+  --color-brand-red-50: #fdecec;
+
+  --color-charcoal: #202124;
+  --color-slate-text: #4a5565;
+  --color-mist: #f5f7fa;
+  --color-line: #e3e8ef;
+  --color-success: #16834a;
+  --color-whatsapp: #25d366;
+  --color-whatsapp-dark: #1da851;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: var(--font-manrope), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --shadow-card: 0 1px 2px rgb(11 45 79 / 0.05), 0 10px 30px -12px rgb(11 45 79 / 0.16);
+  --shadow-card-hover: 0 2px 4px rgb(11 45 79 / 0.06), 0 24px 48px -16px rgb(11 45 79 / 0.28);
+  --shadow-float: 0 12px 32px -8px rgb(0 0 0 / 0.35);
+
+  --animate-marquee: marquee 38s linear infinite;
+  --animate-pulse-ring: pulse-ring 2.4s cubic-bezier(0.2, 0.6, 0.4, 1) infinite;
+  --animate-loader-bar: loader-bar 0.9s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+
+  @keyframes marquee {
+    from { transform: translate3d(0, 0, 0); }
+    to { transform: translate3d(-50%, 0, 0); }
+  }
+  @keyframes pulse-ring {
+    0% { transform: scale(1); opacity: 0.55; }
+    80%, 100% { transform: scale(1.65); opacity: 0; }
+  }
+  @keyframes loader-bar {
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
+  }
+}
+
+/* ───────────── Base ───────────── */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 6rem;
+  }
+  body {
+    @apply bg-white font-sans text-charcoal antialiased;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight text-navy;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: var(--color-brand-red);
+    color: #fff;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-brand-red);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+}
+
+/* ───────────── Reusable patterns ───────────── */
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-6 lg:px-8;
+  }
+  .section {
+    @apply py-20 sm:py-24 lg:py-28;
+  }
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-xs font-semibold tracking-[0.18em] text-brand-red uppercase;
+  }
+  .eyebrow::before {
+    content: "";
+    @apply inline-block h-0.5 w-6 rounded-full bg-brand-red;
+  }
+  .grid-pattern {
+    background-image:
+      linear-gradient(to right, rgb(255 255 255 / 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(255 255 255 / 0.06) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
+  .grid-pattern-light {
+    background-image:
+      linear-gradient(to right, rgb(11 45 79 / 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(11 45 79 / 0.05) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
+}
+
+/* ───────────── Hero entrance (CSS so the headline paints instantly, no JS needed) ───────────── */
+.hero-in {
+  animation: hero-in 0.9s cubic-bezier(0.21, 0.47, 0.32, 0.98) both;
+}
+@keyframes hero-in {
+  from { opacity: 0; transform: translate3d(0, 28px, 0); }
+  to { opacity: 1; transform: none; }
+}
+
+/* ───────────── Page loader (CSS-only, never blocks content without JS) ───────────── */
+.page-loader {
+  animation: loader-out 0.45s ease 0.85s forwards;
+}
+@keyframes loader-out {
+  to { opacity: 0; visibility: hidden; }
+}
+
+/* ───────────── Motion preferences ───────────── */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .page-loader { display: none; }
+}
